@@ -28,7 +28,7 @@ function Notes() {
 
         <div onClick={() => navigate("/")} className='cursor-pointer'>
           <h1 className='text-2xl font-bold bg-gradient-to-r from-white via-gray-300 to-white bg-clip-text text-transparent'>
-            PrepMind AI
+            Cognivo AI
           </h1>
           <p className='text-sm text-gray-300 mt-2'>
             AI-Powered Exam-Focused Notes & Instant Revision
