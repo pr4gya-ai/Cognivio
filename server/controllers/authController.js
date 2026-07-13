@@ -20,7 +20,7 @@ export const googleAuth = async (req, res) => {
       user = await UserModel.create({
         name: name || "User",
         email,
-        credits: 500,
+        credits: 200,
         isCreditAvailable: true,
       });
       console.log("New user created:", user._id);
@@ -29,8 +29,8 @@ export const googleAuth = async (req, res) => {
     }
 
     // ✅ Fix legacy users
-    if (!user.credits || user.credits < 500) {
-      user.credits = 500;
+    if (!user.credits || user.credits < 200) {
+      user.credits = 200;
       user.isCreditAvailable = true;
       await user.save();
     }
