@@ -20,9 +20,7 @@ const PORT = process.env.PORT || 8000;
 app.use(
   cors({
     origin: [
-      "https://ai-powered-exam-notes-generator-client-po5d.onrender.com",
-      "http://localhost:5173",
-      "http://localhost:3000",
+      process.env.CLIENT_URL,
     ],
     credentials: true,
   })

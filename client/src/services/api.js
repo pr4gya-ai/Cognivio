@@ -1,7 +1,7 @@
 import axios from "axios";
 import { setUser } from "../redux/userSlice";
 
-export const serverURL = import.meta.env.VITE_API_URL || "http://localhost:8000";
+export const serverURL = import.meta.env.VITE_API_URL;
 
 const API = axios.create({
   baseURL: serverURL,

@@ -1,9 +1,131 @@
 @import "tailwindcss";
 
+/* ============================================
+   Gen Z Learning Platform — Color Palette
+   ============================================ */
+@theme {
+  --color-genz-purple: #8B5CF6;
+  --color-genz-pink: #EC4899;
+  --color-genz-sky: #38BDF8;
+  --color-genz-yellow: #FACC15;
+  --color-genz-bg: #F8FAFC;
+  --color-genz-text: #111827;
+
+  /* Handy aliases so classes read naturally:
+     bg-primary, text-accent, bg-surface, text-ink ... */
+  --color-primary: #8B5CF6;
+  --color-secondary: #EC4899;
+  --color-accent: #38BDF8;
+  --color-highlight: #FACC15;
+  --color-surface: #F8FAFC;
+  --color-ink: #111827;
+}
+
 * {
     scrollbar-width: none;
     -ms-overflow-style: none;
 }
 *::-webkit-scrollbar {
     display: none;
+}
+
+/* ============================================
+   Base styles
+   ============================================ */
+body {
+  background-color: var(--color-genz-bg);
+  color: var(--color-genz-text);
+}
+
+/* ============================================
+   Gen Z utility classes
+   ============================================ */
+
+/* Signature gradient — purple → pink → sky, the platform's core visual identity */
+.genz-gradient {
+  background-image: linear-gradient(
+    135deg,
+    var(--color-genz-purple) 0%,
+    var(--color-genz-pink) 55%,
+    var(--color-genz-sky) 100%
+  );
+}
+
+.genz-gradient-text {
+  background-image: linear-gradient(
+    135deg,
+    var(--color-genz-purple) 0%,
+    var(--color-genz-pink) 55%,
+    var(--color-genz-sky) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Soft glow used on buttons / cards for a playful, energetic feel */
+.genz-glow {
+  box-shadow: 0 0 24px 0 rgba(139, 92, 246, 0.35);
+}
+
+.genz-glow-pink {
+  box-shadow: 0 0 24px 0 rgba(236, 72, 153, 0.35);
+}
+
+/* Primary CTA button */
+.btn-genz-primary {
+  background-image: linear-gradient(135deg, var(--color-genz-purple), var(--color-genz-pink));
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.65rem 1.5rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-genz-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.35);
+}
+
+/* Secondary / outline button */
+.btn-genz-secondary {
+  background-color: transparent;
+  color: var(--color-genz-purple);
+  border: 2px solid var(--color-genz-purple);
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.6rem 1.4rem;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.btn-genz-secondary:hover {
+  background-color: var(--color-genz-purple);
+  color: #ffffff;
+}
+
+/* Highlight / badge chips (yellow accent) */
+.badge-genz {
+  background-color: var(--color-genz-yellow);
+  color: var(--color-genz-text);
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 9999px;
+}
+
+/* Card surface */
+.card-genz {
+  background-color: #ffffff;
+  border: 1px solid #EDE9FE; /* soft purple-tinted border */
+  border-radius: 1rem;
+  box-shadow: 0 4px 16px rgba(17, 24, 39, 0.06);
+}
+
+/* Sky-blue link/interactive accent */
+.link-genz {
+  color: var(--color-genz-sky);
+  font-weight: 500;
+  text-decoration: none;
+}
+.link-genz:hover {
+  color: var(--color-genz-pink);
+  text-decoration: underline;
 }

@@ -1,4 +1,4 @@
-# PrepMind AI — AI-Powered Smart Notes Generator
+# Cognvio — AI-Powered Smart Notes Generator
 
 > Turns any topic into structured, exam-ready notes in under 3 minutes using Google's Gemini API.
 
@@ -51,7 +51,7 @@
 ## Local setup
 
 ```bash
-git clone https://github.com/pr4gya-ai/prepminai
+git clone https://github.com/pr4gya-ai/cognvio
 cd prepminai
 npm install
 # Add .env with GEMINI_API_KEY, STRIPE_SECRET_KEY, MONGO_URI, JWT_SECRET
@@ -69,4 +69,4 @@ npm run dev
 
 Built by [Pragya Singh](https://linkedin.com/in/pragya-singh) · Integrated MCA @ Parul University
 # AI-Smart-Notes-Generator
-# Cognivio
+# Cognvio
