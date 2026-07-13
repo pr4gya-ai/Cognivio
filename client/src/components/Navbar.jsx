@@ -48,7 +48,7 @@ const Navbar = () => {
         <img src="/assets/logo.jpg" alt="Logo" className='w-12 h-12 aspect-square object-cover rounded-none border border-white/20' />
 
         <span className='text-lg font-semibold text-white'>
-          PrepMind <span className='text-gray-400'>AI</span>
+          Cognivo <span className='text-gray-400'>AI</span>
         </span>
       </div>
 
