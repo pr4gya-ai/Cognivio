@@ -76,7 +76,7 @@ const Auth = () => {
         <div className='flex items-center gap-3'>
           <img src='/assets/logo.jpg' alt='ExamNotes AI logo' className='h-10 w-10 object-contain rounded-full border border-white/20' />
           <h1 className='text-2xl font-bold bg-linear-to-r from-white via-gray-300 to-white bg-clip-text text-transparent'>
-            PrepMind AI
+            Cognivo AI
           </h1>
         </div>
 
