@@ -28,8 +28,8 @@ export const getCurrentUser = async (req, res) => {
         }
 
         // Ensure legacy users get the current default credits.
-        if (!user.credits || user.credits < 500) {
-            user.credits = 500;
+        if (!user.credits || user.credits < 200) {
+            user.credits = 200;
             user.isCreditAvailable = true;
             await user.save();
         }
