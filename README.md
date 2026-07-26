@@ -4,7 +4,7 @@
 ---
  
 ## What it does
-- Paste a topic or paste raw text → get structured, exam-focused notes instantly
+- Paste a topic or raw text → get structured, exam-focused notes instantly
 - Premium users unlock unlimited note generation (Stripe payment integration)
 - Notes are formatted with headings, key points, and summary sections
 - Saves 70% of manual note-creation time
@@ -33,8 +33,8 @@
  
 ## Local setup
 ```bash
-git clone https://github.com/pr4gya-ai/cognvio
-cd cognivio
+git clone https://github.com/pr4gya-ai/cognivo
+cd cognivo
 npm install
 # Add .env with GEMINI_API_KEY, STRIPE_SECRET_KEY, MONGO_URI, JWT_SECRET
 npm run dev
@@ -43,7 +43,7 @@ npm run dev
 ## Key learnings
 - Prompt engineering for consistent structured output from LLMs
 - Stripe webhook verification to prevent payment fraud
-- MongoDB query optimisation for sub-100ms response times
+- MongoDB query optimization for sub-100ms response times
 - JWT refresh token rotation pattern
 ---
 Built by [Pragya Singh](https://linkedin.com/in/pragya-singh) · Integrated MCA @ Parul University
