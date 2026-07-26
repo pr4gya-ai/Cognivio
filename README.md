@@ -43,7 +43,7 @@
 ## Local setup
 ```bash
 git clone https://github.com/pr4gya-ai/cognvio
-cd prepminai
+cd cognivio
 npm install
 # Add .env with GEMINI_API_KEY, STRIPE_SECRET_KEY, MONGO_URI, JWT_SECRET
 npm run dev
