@@ -57,5 +57,3 @@ npm run dev
 ---
 Built by [Pragya Singh](https://linkedin.com/in/pragya-singh) · Integrated MCA @ Parul University
  
-# AI-Smart-Notes-Generator
-# Cognivo
