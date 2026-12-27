@@ -22,20 +22,17 @@ function App() {
 
   const [loading, setLoading] = useState(true)
 
+  // Check for an existing session once, when the app loads.
+  // Re-checking every time userData changes could log the user back in
+  // right after they sign out.
   useEffect(() => {
     const fetchUser = async () => {
-
-      // Only call API if Redux has no user
-      if (!userData) {
-        await getCurrentUser(dispatch)
-      }
-
+      await getCurrentUser(dispatch)
       setLoading(false)
     }
 
     fetchUser()
-
-  }, [dispatch, userData])   // ✅ added userData
+  }, [dispatch])
 
   console.log("Current user data:", userData)
 
