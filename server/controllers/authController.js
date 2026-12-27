@@ -1,7 +1,17 @@
-
 import UserModel from "../models/userModel.js";
 import { generateToken } from "../utils/token.js";
 
+
+// The same options must be used to set and to clear the cookie,
+// otherwise the browser can ignore the clear request.
+const cookieOptions = () => {
+  const isProd = process.env.NODE_ENV === "production";
+  return {
+    httpOnly: true,
+    secure: isProd,
+    sameSite: isProd ? "none" : "lax",
+  };
+};
 
 export const googleAuth = async (req, res) => {
   try {
@@ -37,12 +47,8 @@ export const googleAuth = async (req, res) => {
 
     const token = await generateToken(user._id);
 
-    const isProd = process.env.NODE_ENV === "production";
-
     res.cookie("token", token, {
-      httpOnly: true,
-      secure: isProd,
-      sameSite: isProd ? "none" : "lax",
+      ...cookieOptions(),
       maxAge: 7 * 24 * 60 * 60 * 1000,
     });
 
@@ -61,10 +67,9 @@ export const googleAuth = async (req, res) => {
 
 export const logout = async (req, res) => {
     try{
-        await res.clearCookie("token")
+        res.clearCookie("token", cookieOptions());
         return res.status(200).json({message: "Logged out successfully"});
     } catch (error) {
         return res.status(500).json({ message: "Error during logout" });
     }
 }
-
